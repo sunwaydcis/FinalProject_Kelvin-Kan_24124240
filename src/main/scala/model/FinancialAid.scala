@@ -7,7 +7,7 @@ package model
  */
 class FinancialAid extends Subsidy {
 
-  override val name: String = "B40 Financial Assistance"
+  override val name: String = "B40 Financial Subsidy"
 
   override val amount: Double = 500.00
 

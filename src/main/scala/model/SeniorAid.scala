@@ -7,13 +7,13 @@ package model
  */
 class SeniorAid extends Subsidy {
 
-  override val name: String = "Senior Citizen Assistance"
+  override val name: String = "Senior Citizen Subsidy"
 
   override val amount: Double = 350.00
 
   // Eligibility check logic
   override def isEligible(applicant: Applicant): Boolean = {
-    applicant.age >= 60
+    applicant.age >= 55
   }
 
 }

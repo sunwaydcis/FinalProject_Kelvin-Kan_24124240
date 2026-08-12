@@ -9,7 +9,7 @@ import scala.io.Source
  * ============================================================================
  * SINGLETON STORAGE REPOSITORY: ApplicantRepository
  * ============================================================================
- * VIVA EXPLANATION / CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Singleton Object (object ApplicantRepository):
  *    - Serves as a single, shared data access layer across the entire app.
  * 2. Mutable Collection (ListBuffer):
@@ -133,13 +133,13 @@ object ApplicantRepository {
 
               val subsidies = subsidyNames.flatMap { name =>
                 name.trim match {
-                  case "Financial Aid" | "B40 Financial Assistance" =>
+                  case "Financial Aid" | "B40 Financial Assistance" | "B40 Subsidy" | "B40 Financial Subsidy" =>
                     Some(new FinancialAid())
-                  case "Education Aid" | "Education Support Grant" =>
+                  case "Education Aid" | "Education Support Grant" | "PTPTN Education Support Grant" | "PTPTN Education Subsidy" | "Education Subsidy" =>
                     Some(new EducationAid())
-                  case "Disability Aid" | "Disability Living Allowance" =>
+                  case "Disability Aid" | "Disability Living Allowance" | "Disability Living Subsidy" | "Disability Subsidy" =>
                     Some(new DisabilityAid())
-                  case "Senior Aid" | "Senior Citizen Assistance" =>
+                  case "Senior Aid" | "Senior Citizen Assistance" | "Senior Citizen Subsidy" =>
                     Some(new SeniorAid())
                   case _ =>
                     None

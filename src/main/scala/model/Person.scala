@@ -4,7 +4,7 @@ package model
  * ============================================================================
  * ABSTRACT CLASS: Person
  * ============================================================================
- * VIVA EXPLANATION / OOP CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Abstraction:
  *    - An 'abstract class' cannot be instantiated directly using 'new Person(...)'.
  *    - It acts as a base blueprint for specific sub-types (e.g., Applicant).

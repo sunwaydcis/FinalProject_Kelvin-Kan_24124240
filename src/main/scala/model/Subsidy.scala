@@ -4,7 +4,7 @@ package model
  * ============================================================================
  * TRAIT: Subsidy
  * ============================================================================
- * VIVA EXPLANATION / OOP CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Trait:
  *    - In Scala, a 'trait' is similar to an Interface in Java. It defines a set
  *      of abstract members that implementing classes must define.

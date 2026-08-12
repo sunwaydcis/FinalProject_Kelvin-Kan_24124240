@@ -14,7 +14,7 @@ import util.SceneManager
  * ============================================================================
  * VIEW COMPONENT: ResultView
  * ============================================================================
- * VIVA EXPLANATION / CONCEPTS:
+ * OOP CONCEPTS:
  * 1. State Holding (setResult):
  *    - Holds calculated evaluation results before constructing the scene graph.
  * 2. Functional UI Generation:

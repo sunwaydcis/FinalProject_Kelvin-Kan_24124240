@@ -16,7 +16,7 @@ import util.SceneManager
  * ============================================================================
  * VIEW COMPONENT: RecordsView
  * ============================================================================
- * VIVA EXPLANATION / SCALAFX CONCEPTS:
+ * OOP CONCEPTS:
  * 1. ObservableBuffer:
  *    - A reactive ScalaFX collection that automatically notifies UI controls (like TableView)
  *      when data items are added, removed, or modified.

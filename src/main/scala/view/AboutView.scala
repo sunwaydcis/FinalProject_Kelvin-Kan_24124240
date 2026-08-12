@@ -12,7 +12,7 @@ import util.SceneManager
  * ============================================================================
  * VIEW COMPONENT: AboutView
  * ============================================================================
- * VIVA EXPLANATION / CONCEPTS:
+ * OOP CONCEPTS:
  * 1. ScrollPane UI Container:
  *    - Wraps a VBox layout node to allow scrolling when UI content exceeds screen height.
  * 2. Documentation & System Guide:
@@ -83,7 +83,7 @@ object AboutView {
                   font = Font.font("System", FontWeight.Bold, 16)
                   style = "-fx-text-fill: #0284c7;"
                 },
-                new Label("1. B40 Financial Assistance (FinancialAid)") {
+                new Label("1. B40 Financial Subsidy (FinancialAid)") {
                   font = Font.font("System", FontWeight.Bold, 14)
                   style = "-fx-text-fill: #0f172a;"
                 },
@@ -91,15 +91,15 @@ object AboutView {
                   font = Font.font("System", FontWeight.Normal, 13)
                   style = "-fx-text-fill: #475569;"
                 },
-                new Label("2. Education Support Grant (EducationAid)") {
+                new Label("2. PTPTN Education Subsidy (EducationAid)") {
                   font = Font.font("System", FontWeight.Bold, 14)
                   style = "-fx-text-fill: #0f172a;"
                 },
-                new Label("   • Criteria: Number of Dependents ≥ 3\n   • Benefit Payout: RM 300.00 / month") {
+                new Label("   • Criteria: Registered Student OR Household Dependents ≥ 1\n   • Benefit Payout: RM 600.00 / month") {
                   font = Font.font("System", FontWeight.Normal, 13)
                   style = "-fx-text-fill: #475569;"
                 },
-                new Label("3. Disability Living Allowance (DisabilityAid)") {
+                new Label("3. Disability Living Subsidy (DisabilityAid)") {
                   font = Font.font("System", FontWeight.Bold, 14)
                   style = "-fx-text-fill: #0f172a;"
                 },
@@ -107,11 +107,11 @@ object AboutView {
                   font = Font.font("System", FontWeight.Normal, 13)
                   style = "-fx-text-fill: #475569;"
                 },
-                new Label("4. Senior Citizen Assistance (SeniorAid)") {
+                new Label("4. Senior Citizen Subsidy (SeniorAid)") {
                   font = Font.font("System", FontWeight.Bold, 14)
                   style = "-fx-text-fill: #0f172a;"
                 },
-                new Label("   • Criteria: Applicant Age ≥ 60 years old\n   • Benefit Payout: RM 350.00 / month") {
+                new Label("   • Criteria: Applicant Age ≥ 55 years old\n   • Benefit Payout: RM 350.00 / month") {
                   font = Font.font("System", FontWeight.Normal, 13)
                   style = "-fx-text-fill: #475569;"
                 }

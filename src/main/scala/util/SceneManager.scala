@@ -9,7 +9,7 @@ import view._
  * ============================================================================
  * SCENE NAVIGATION CONTROLLER: SceneManager
  * ============================================================================
- * VIVA EXPLANATION / CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Singleton Controller Pattern:
  *    - Centralizes scene switching logic so individual view components don't
  *      need to manage JavaFX Stage references directly.

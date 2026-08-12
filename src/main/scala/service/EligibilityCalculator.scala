@@ -6,7 +6,7 @@ import model._
  * ============================================================================
  * SERVICE CLASS: EligibilityCalculator
  * ============================================================================
- * VIVA EXPLANATION / FUNCTIONAL PROGRAMMING CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Decoupling Business Logic:
  *    - Keeps calculation rules separate from the UI views (MVC design pattern).
  * 2. Higher-Order Functions & Collection API:

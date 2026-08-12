@@ -13,7 +13,7 @@ import util.SceneManager
  * ============================================================================
  * VIEW COMPONENT: HomeView
  * ============================================================================
- * VIVA EXPLANATION / SCALAFX UI CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Scene Graph Construction:
  *    - Creates a new Scene(950, 650) containing a VBox layout node as its root.
  * 2. Layout Containers:

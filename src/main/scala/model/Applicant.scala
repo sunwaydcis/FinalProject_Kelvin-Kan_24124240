@@ -4,7 +4,7 @@ package model
  * ============================================================================
  * CONCRETE SUBCLASS: Applicant
  * ============================================================================
- * VIVA EXPLANATION / OOP CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Inheritance (extends Person):
  *    - Applicant inherits basic personal attributes (name, icNumber, age) from Person.
  * 2. Field Extension & Encapsulation:

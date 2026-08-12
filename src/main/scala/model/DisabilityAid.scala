@@ -7,7 +7,7 @@ package model
  */
 class DisabilityAid extends Subsidy {
 
-  override val name: String = "Disability Living Allowance"
+  override val name: String = "Disability Living Subsidy"
 
   override val amount: Double = 400.00
 

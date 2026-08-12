@@ -5,7 +5,7 @@ import util.SceneManager
  * ============================================================================
  * MAIN APPLICATION ENTRY POINT (MainApp)
  * ============================================================================
- * VIVA EXPLANATION / OOP CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Singleton Object (object MainApp):
  *    - In Scala, 'object' defines a singleton instance (a class that has exactly
  *      one instance). It replaces Java's static 'main' method.

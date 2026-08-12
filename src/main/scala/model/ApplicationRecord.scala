@@ -4,7 +4,7 @@ package model
  * ============================================================================
  * CASE CLASS: ApplicationRecord
  * ============================================================================
- * VIVA EXPLANATION / OOP CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Case Class in Scala:
  *    - Automatically generates accessor methods for constructor parameters.
  *    - Provides built-in immutability (val by default).

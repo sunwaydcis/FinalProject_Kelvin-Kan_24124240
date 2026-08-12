@@ -1,13 +1,13 @@
 Name,IC Number,Age,Income,Dependents,Employment,Disability,Subsidies,Total Benefit
-Derrick Chan,040409101285,22,2500.0,3,Employed,false,B40 Financial Assistance|Education Support Grant,800.0
-Derrick Teoh,020718075319,25,7800.0,1,Employed,false,,0.0
-Ryan Cheng,021124146123,21,1900.0,0,Student,true,B40 Financial Assistance|Disability Living Allowance,900.0
-Kelvin Kan,021212085013,26,12000.0,2,Employed,false,,0.0
-Amirul Syahmi bin Hassan,020615105317,24,2400.0,4,Employed,false,B40 Financial Assistance|Education Support Grant,800.0
-Brandon Ng Kam Yung,461219015239,80,1800.0,3,Retired,true,B40 Financial Assistance|Education Support Grant|Disability Living Allowance|Senior Citizen Assistance,1550.0
-Nurul Aishah binti Ismail,030930106142,23,2100.0,3,Self-Employed,false,B40 Financial Assistance|Education Support Grant,800.0
-Jason Tan Wei Jie,981104145829,28,8500.0,1,Employed,false,,0.0
-Izzah Zainab binti Abdullah,590412015678,67,1500.0,1,Retired,false,B40 Financial Assistance|Senior Citizen Assistance,850.0
-Darren Liew Kah Lok,640315085679,62,1800.0,3,Retired,true,B40 Financial Assistance|Education Support Grant|Disability Living Allowance|Senior Citizen Assistance,1550.0
-Farizah binti Ahmad,910520035412,35,2700.0,4,Employed,false,B40 Financial Assistance|Education Support Grant,800.0
-Michelle Wong Ling Ling,840718135204,42,3500.0,3,Unemployed,false,Education Support Grant,300.0
+Derrick Chan,040409101285,22,2500.0,3,Employed,false,B40 Financial Subsidy|PTPTN Education Subsidy,1100.0
+Derrick Teoh,010718075319,25,7800.0,1,Employed,false,PTPTN Education Subsidy,600.0
+Ryan Cheng,051124146123,21,1900.0,0,Student,true,B40 Financial Subsidy|PTPTN Education Subsidy|Disability Living Subsidy,1500.0
+Kelvin Kan,001212085013,26,12000.0,2,Employed,false,PTPTN Education Subsidy,600.0
+Amirul Syahmi bin Hassan,020615105317,24,2400.0,4,Employed,false,B40 Financial Subsidy|PTPTN Education Subsidy,1100.0
+Brandon Ng Kam Yung,461219015239,80,1800.0,3,Retired,true,B40 Financial Subsidy|PTPTN Education Subsidy|Disability Living Subsidy|Senior Citizen Subsidy,1850.0
+Nurul Aishah binti Ismail,030930106142,23,2100.0,3,Self-Employed,false,B40 Financial Subsidy|PTPTN Education Subsidy,1100.0
+Jason Tan Wei Jie,981104145829,28,8500.0,1,Employed,false,PTPTN Education Subsidy,600.0
+Hjh Zainab binti Abdullah,590412015678,67,1500.0,1,Retired,false,B40 Financial Subsidy|PTPTN Education Subsidy|Senior Citizen Subsidy,1450.0
+Darren Liew Kah Lok,640315085679,62,1800.0,3,Retired,true,B40 Financial Subsidy|PTPTN Education Subsidy|Disability Living Subsidy|Senior Citizen Subsidy,1850.0
+Farizah binti Ahmad,910520035412,35,2700.0,4,Employed,false,B40 Financial Subsidy|PTPTN Education Subsidy,1100.0
+Michelle Wong Ling Ling,840718135204,42,3500.0,3,Unemployed,false,PTPTN Education Subsidy,600.0

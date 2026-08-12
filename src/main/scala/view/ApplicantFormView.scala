@@ -16,7 +16,7 @@ import storage.ApplicantRepository
  * ============================================================================
  * VIEW COMPONENT: ApplicantFormView
  * ============================================================================
- * VIVA EXPLANATION / CONCEPTS:
+ * OOP CONCEPTS:
  * 1. Form UI Controls:
  *    - TextField: Single-line input for text and numbers.
  *    - ComboBox[String]: Dropdown selection control.
